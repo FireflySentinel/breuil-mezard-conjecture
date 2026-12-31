@@ -1,0 +1,73 @@
+<?xml version="1.0"?>
+<!DOCTYPE ipe SYSTEM "ipe.dtd">
+<ipe version="70218" creator="Ipe 7.2.29">
+<info title="Specializations for the finite map defined by the global equations" author="Qiyuan Gu"/>
+<preamble>\usepackage{amsmath,amssymb}\usepackage[T1]{fontenc}\usepackage{lmodern}</preamble>
+<ipestyle name="breuilmezard">
+<symbol name="arrow/normal(spx)">
+<path stroke="sym-stroke" fill="sym-stroke" pen="sym-pen">
+0 0 m
+-1 0.315 l
+-0.8 0 l
+-1 -0.315 l
+h
+</path>
+</symbol>
+<pen name="heavier" value="0.8"/>
+<pen name="fat" value="1.2"/>
+<dashstyle name="dashed" value="[4 2.5] 0"/>
+<dashstyle name="dotted" value="[0.7 2.3] 0"/>
+<color name="gray" value="0.45"/>
+<color name="lightgray" value="0.8"/>
+<gridsize name="4 pts" value="4"/>
+<gridsize name="8 pts" value="8"/>
+<textsize name="small" value="\small"/>
+<textsize name="footnote" value="\footnotesize"/>
+<layout paper="460 148" origin="0 0" frame="460 148"/>
+</ipestyle>
+<page>
+<layer name="specializations"/>
+<layer name="primes"/>
+<layer name="degrees"/>
+<view layers="specializations primes degrees" active="specializations"/>
+<path layer="specializations" stroke="black" pen="0.82" cap="1" join="1" arrow="normal/4.7">
+246.472 116.246 m
+182.127 77.117 l
+</path>
+<path layer="specializations" stroke="black" pen="0.82" cap="1" join="1" arrow="normal/4.7">
+255.528 116.246 m
+319.873 77.117 l
+</path>
+<path layer="specializations" stroke="black" pen="0.85" dash="[4.2 3] 0" cap="1" join="1" arrow="normal/4.7">
+181.528 71.246 m
+245.873 32.117 l
+</path>
+<path layer="specializations" stroke="0.39" pen="0.66" dash="[.55 2.4] 0" cap="1" join="1" arrow="normal/4.3">
+320.472 71.246 m
+256.127 32.117 l
+</path>
+<path layer="primes" stroke="black" fill="black" pen="0.78" cap="1" join="1">
+2.45 0 0 2.45 251 119 e
+</path>
+<path layer="primes" stroke="black" fill="black" pen="0.78" cap="1" join="1">
+2.45 0 0 2.45 177 74 e
+</path>
+<path layer="primes" stroke="black" fill="black" pen="0.78" cap="1" join="1">
+2.45 0 0 2.45 325 74 e
+</path>
+<path layer="primes" stroke="black" fill="white" pen="0.78" cap="1" join="1">
+2.45 0 0 2.45 251 29 e
+</path>
+<text layer="primes" transformations="translations" pos="251 101" stroke="black" type="label" halign="center" valign="center" size="10.7" style="math">(0)</text>
+<text layer="primes" transformations="translations" pos="194 74" stroke="black" type="label" halign="left" valign="center" size="10.7" style="math">(\varpi)</text>
+<text layer="primes" transformations="translations" pos="308 74" stroke="black" type="label" halign="right" valign="center" size="10.7" style="math">\mathfrak t</text>
+<text layer="primes" transformations="translations" pos="251 51" stroke="black" type="label" halign="center" valign="center" size="10.7" style="math">(\varpi,\mathfrak t)</text>
+<text layer="degrees" transformations="translations" pos="251 135" stroke="black" type="label" halign="center" valign="center" size="11" style="math">\operatorname{rank}_{\Lambda} A</text>
+<text layer="degrees" transformations="translations" pos="165 66.9" stroke="black" type="label" halign="right" valign="center" size="11" style="math">\bigl(\prod_{v\mid p}m_x(P_v)\bigr)\,\underbrace{[\operatorname{Frac} C_x:\operatorname{Frac}\overline\Lambda]}_{\textstyle e_x}</text>
+<text layer="degrees" transformations="translations" pos="337 74" stroke="black" type="label" halign="left" valign="center" size="11" style="math">\dim_E \big(B(\mathbf P,\omega)[1/p]\big)</text>
+<text layer="degrees" transformations="translations" pos="251 12" stroke="black" type="label" halign="center" valign="center" size="10.8" style="math">e_x=\dim_k (C_x/\mathfrak t C_x)</text>
+<text layer="degrees" transformations="translations" pos="205 104" stroke="black" type="label" halign="center" valign="center" size="10.25" style="math">A</text>
+<text layer="degrees" transformations="translations" pos="297 104" stroke="black" type="label" halign="center" valign="center" size="10.25" style="math">A</text>
+<text layer="degrees" transformations="translations" pos="203 43" stroke="black" type="label" halign="center" valign="center" size="10.25" style="math">C_x</text>
+</page>
+</ipe>

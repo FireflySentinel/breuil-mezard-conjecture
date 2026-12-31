@@ -1,0 +1,102 @@
+<?xml version="1.0"?>
+<!DOCTYPE ipe SYSTEM "ipe.dtd">
+<ipe version="70218" creator="Ipe 7.2.29">
+<info title="The nonzero alternating pairings on the linear subspace in rank five" author="Qiyuan Gu"/>
+<preamble>\usepackage{amsmath,amssymb}\usepackage[T1]{fontenc}\usepackage{lmodern}</preamble>
+<ipestyle name="breuilmezard">
+<symbol name="arrow/normal(spx)">
+<path stroke="sym-stroke" fill="sym-stroke" pen="sym-pen">
+0 0 m
+-1 0.315 l
+-0.8 0 l
+-1 -0.315 l
+h
+</path>
+</symbol>
+<pen name="heavier" value="0.8"/>
+<pen name="fat" value="1.2"/>
+<dashstyle name="dashed" value="[4 2.5] 0"/>
+<dashstyle name="dotted" value="[0.7 2.3] 0"/>
+<color name="gray" value="0.45"/>
+<color name="lightgray" value="0.8"/>
+<gridsize name="4 pts" value="4"/>
+<gridsize name="8 pts" value="8"/>
+<textsize name="small" value="\small"/>
+<textsize name="footnote" value="\footnotesize"/>
+<layout paper="446 156" origin="0 0" frame="446 156"/>
+</ipestyle>
+<page>
+<layer name="diagonal"/>
+<layer name="off-diagonal"/>
+<layer name="entries"/>
+<layer name="components"/>
+<view layers="diagonal off-diagonal entries components" active="diagonal"/>
+<path layer="diagonal" stroke="0.23" pen="0.77" dash="[3.25 2.4] 0" cap="1" join="1" arrow="normal/4.55">
+43 23 m
+43 60 l
+</path>
+<path layer="diagonal" stroke="0.23" pen="0.77" dash="[3.25 2.4] 0" cap="1" join="1" arrow="normal/4.55">
+163 23 m
+163 60 l
+</path>
+<path layer="diagonal" stroke="0.23" pen="0.77" dash="[3.25 2.4] 0" cap="1" join="1" arrow="normal/4.55">
+283 23 m
+283 60 l
+</path>
+<path layer="diagonal" stroke="0.23" pen="0.77" dash="[3.25 2.4] 0" cap="1" join="1" arrow="normal/4.55">
+403 23 m
+403 60 l
+</path>
+<path layer="off-diagonal" stroke="black" pen="0.77" cap="1" join="1" arrow="normal/4.55">
+57 70 m
+149 70 l
+</path>
+<path layer="off-diagonal" stroke="black" pen="0.77" cap="1" join="1" arrow="normal/4.55">
+177 70 m
+269 70 l
+</path>
+<path layer="off-diagonal" stroke="black" pen="0.77" cap="1" join="1" arrow="normal/4.55">
+297 70 m
+389 70 l
+</path>
+<path layer="off-diagonal" stroke="black" pen="0.77" cap="1" join="1" arrow="normal/4.55">
+49 79.65 m
+83 134.35 l
+</path>
+<path layer="off-diagonal" stroke="black" pen="0.77" cap="1" join="1" arrow="normal/4.55">
+57 76 m
+208 138 l
+</path>
+<path layer="off-diagonal" stroke="black" pen="0.77" cap="1" join="1" arrow="normal/4.55">
+177 76 m
+328 138 l
+</path>
+<text layer="entries" transformations="translations" pos="43 13" stroke="black" type="label" halign="center" valign="center" size="11" style="math">(u_{1}-u_{2})e</text>
+<text layer="entries" transformations="translations" pos="43 70" stroke="black" type="label" halign="center" valign="center" size="11" style="math">X_{12}</text>
+<text layer="entries" transformations="translations" pos="163 13" stroke="black" type="label" halign="center" valign="center" size="11" style="math">(u_{2}-u_{3})e</text>
+<text layer="entries" transformations="translations" pos="163 70" stroke="black" type="label" halign="center" valign="center" size="11" style="math">X_{23}</text>
+<text layer="entries" transformations="translations" pos="283 13" stroke="black" type="label" halign="center" valign="center" size="11" style="math">(u_{3}-u_{4})e</text>
+<text layer="entries" transformations="translations" pos="283 70" stroke="black" type="label" halign="center" valign="center" size="11" style="math">X_{34}</text>
+<text layer="entries" transformations="translations" pos="403 13" stroke="black" type="label" halign="center" valign="center" size="11" style="math">(u_{4}-u_{5})e</text>
+<text layer="entries" transformations="translations" pos="403 70" stroke="black" type="label" halign="center" valign="center" size="11" style="math">X_{45}</text>
+<text layer="entries" transformations="translations" pos="89 144" stroke="black" type="label" halign="center" valign="center" size="11" style="math">X_{24}</text>
+<text layer="entries" transformations="translations" pos="222 144" stroke="black" type="label" halign="center" valign="center" size="11" style="math">X_{25}</text>
+<text layer="entries" transformations="translations" pos="342 144" stroke="black" type="label" halign="center" valign="center" size="11" style="math">X_{35}</text>
+<text layer="components" transformations="translations" pos="59 43" stroke="black" type="label" halign="center" valign="center" size="9.75" style="math">z_{12}f</text>
+<text layer="components" transformations="translations" pos="74 59" stroke="black" type="label" halign="center" valign="center" size="9.75" style="math">z_{13}a_{13}</text>
+<text layer="components" transformations="translations" pos="132 59" stroke="black" type="label" halign="center" valign="center" size="9.75" style="math">z_{13}b_{13}</text>
+<text layer="components" transformations="translations" pos="179 43" stroke="black" type="label" halign="center" valign="center" size="9.75" style="math">z_{23}f</text>
+<text layer="components" transformations="translations" pos="194 59" stroke="black" type="label" halign="center" valign="center" size="9.75" style="math">z_{24}a_{24}</text>
+<text layer="components" transformations="translations" pos="252 59" stroke="black" type="label" halign="center" valign="center" size="9.75" style="math">z_{24}b_{24}</text>
+<text layer="components" transformations="translations" pos="299 43" stroke="black" type="label" halign="center" valign="center" size="9.75" style="math">z_{34}f</text>
+<text layer="components" transformations="translations" pos="314 59" stroke="black" type="label" halign="center" valign="center" size="9.75" style="math">z_{35}a_{35}</text>
+<text layer="components" transformations="translations" pos="372 59" stroke="black" type="label" halign="center" valign="center" size="9.75" style="math">z_{35}b_{35}</text>
+<text layer="components" transformations="translations" pos="419 43" stroke="black" type="label" halign="center" valign="center" size="9.75" style="math">z_{45}f</text>
+<text layer="components" transformations="translations" pos="36 94" stroke="black" type="label" halign="center" valign="center" size="9.75" style="math">z_{14}a_{14}</text>
+<text layer="components" transformations="translations" pos="55 125" stroke="black" type="label" halign="center" valign="center" size="9.75" style="math">z_{14}b_{14}</text>
+<text layer="components" transformations="translations" pos="91 104" stroke="black" type="label" halign="center" valign="center" size="9.75" style="math">z_{15}a_{15}</text>
+<text layer="components" transformations="translations" pos="174 139" stroke="black" type="label" halign="center" valign="center" size="9.75" style="math">z_{15}b_{15}</text>
+<text layer="components" transformations="translations" pos="211 104" stroke="black" type="label" halign="center" valign="center" size="9.75" style="math">z_{25}a_{25}</text>
+<text layer="components" transformations="translations" pos="294 139" stroke="black" type="label" halign="center" valign="center" size="9.75" style="math">z_{25}b_{25}</text>
+</page>
+</ipe>

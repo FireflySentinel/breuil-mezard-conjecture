@@ -6,7 +6,7 @@ The paper proves that the same effective cycles on the reduced Emerton–Gee sta
 
 ## The multiplicity formula
 
-Let $F/\mathbb Q_p$ be finite and let $\bar\rho\colon G_F\to\mathrm{GL}_n(\overline{\mathbb F}_p)$ be continuous. [Theorem 1.1](paper/breuilmezard.tex#L135) gives a unique family of nonnegative integers $\mu_W(\bar\rho)$ indexed by Serre weights. For every labelled dominant integral weight $\lambda$ and every inertial type $\tau$,
+Let $F/\mathbb Q_p$ be finite and let $\bar\rho\colon G_F\to\mathrm{GL}_n(\overline{\mathbb F}_p)$ be continuous. [Theorem 1.1](paper/breuilmezard.tex#L104) gives a unique family of nonnegative integers $\mu_W(\bar\rho)$ indexed by Serre weights. For every labelled dominant integral weight $\lambda$ and every inertial type $\tau$,
 
 $$
 e\bigl(R^\diamond_{\bar\rho}(\lambda,\tau)/\varpi\bigr)
